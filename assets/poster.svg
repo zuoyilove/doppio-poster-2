@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#F7F1E6"/>
+  <!-- decorative echoes of the logo circles -->
+  <circle cx="1120" cy="90" r="230" fill="#F0664A" opacity="0.10"/>
+  <circle cx="60" cy="1420" r="260" fill="#3B2C56" opacity="0.07"/>
+  <circle cx="1080" cy="1330" r="90" fill="#F4A47E" opacity="0.35"/>
+
+  <!-- official Doppio logo, unaltered, scaled -->
+  <g transform="translate(285,96) scale(1.909)">
+    <defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs>
+    <circle cx="42" cy="46" r="26" fill="#3B2C56"/>
+    <circle cx="62" cy="58" r="22" fill="#F0664A"/>
+    <circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/>
+    <text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#3B2C56">Dop<tspan fill="#F0664A">p</tspan>io</text>
+  </g>
+
+  <!-- headline -->
+  <text x="600" y="470" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="104" fill="#3B2C56">The meeting ends.</text>
+  <text x="600" y="592" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="104" fill="#F0664A">The notes stay.</text>
+
+  <text x="600" y="676" text-anchor="middle" font-family="Outfit" font-weight="500" font-size="40" fill="#3B2C56" opacity="0.78">AI notes for meetings, classes &amp; calls — in 60+ languages.</text>
+
+  <!-- transcript card -->
+  <rect x="140" y="740" width="920" height="380" rx="28" fill="#FFFFFF"/>
+  <rect x="140" y="740" width="920" height="380" rx="28" fill="none" stroke="#3B2C56" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="196" cy="800" r="10" fill="#F0664A"/>
+  <text x="224" y="814" font-family="Outfit" font-weight="700" font-size="30" fill="#3B2C56" opacity="0.55">LIVE TRANSCRIPT</text>
+
+  <text x="196" y="892" font-family="Outfit" font-weight="500" font-size="37" fill="#3B2C56">“Let’s ship it on Friday.”</text>
+  <text x="196" y="958" font-family="Outfit" font-weight="500" font-size="37" fill="#3B2C56">“Thik ache — I’ll send the notes.”</text>
+  <text x="196" y="1024" font-family="Outfit" font-weight="500" font-size="37" fill="#3B2C56">“Perfect. See everyone Monday.”</text>
+
+  <text x="196" y="1086" font-family="Outfit" font-weight="700" font-size="30" fill="#F0664A">✓ Decisions, action items &amp; summary — written for you</text>
+
+  <!-- badges -->
+  <g font-family="Outfit" font-weight="700" font-size="32" fill="#3B2C56">
+    <rect x="140" y="1196" width="272" height="72" rx="36" fill="#FFFFFF" stroke="#3B2C56" stroke-opacity="0.16" stroke-width="2"/>
+    <text x="276" y="1244" text-anchor="middle">No bot joins</text>
+    <rect x="452" y="1196" width="296" height="72" rx="36" fill="#FFFFFF" stroke="#3B2C56" stroke-opacity="0.16" stroke-width="2"/>
+    <text x="600" y="1244" text-anchor="middle">No audio kept</text>
+    <rect x="788" y="1196" width="272" height="72" rx="36" fill="#FFFFFF" stroke="#3B2C56" stroke-opacity="0.16" stroke-width="2"/>
+    <text x="924" y="1244" text-anchor="middle">Free to try</text>
+  </g>
+
+  <text x="600" y="1380" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="44" fill="#3B2C56">heydoppio.com</text>
+  <text x="600" y="1432" text-anchor="middle" font-family="Outfit" font-weight="500" font-size="30" fill="#3B2C56" opacity="0.6">Even Bangla-English, mid-sentence.</text>
+</svg>

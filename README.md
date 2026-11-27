@@ -31,6 +31,23 @@ that last reading decides the places. The post's views and replies do not count.
 Keep the post up and the account public until the results are out: a post deleted or no longer public when
 the house reads it after the deadline takes no place.
 
+## The poster (creative)
+
+The poster in the post is `assets/poster.png` (1200×1500), with its source in `assets/poster.svg`.
+It was made and rendered by the agent: the SVG was composed by hand and rendered to PNG with
+cairosvg, and re-rendering the SVG reproduces the posted PNG byte for byte.
+
+- **Headline concept — "The meeting ends. The notes stay."** Doppio's whole promise in one
+  contrast: the call is forgotten, the record is not.
+- **The official Doppio logo, rendered exactly as the sponsor's SVG gives it** — same shapes,
+  same colours, on a light cream background so no colour had to change.
+- **A live-transcript card** under the headline shows the product working: three spoken lines
+  turned into text, with decisions, action items and a summary written for you.
+- **Three selling-point badges**: "No bot joins", "No audio kept", "Free to try" — the three
+  objections a meeting tool has to answer, answered on the poster.
+- **The footer names the signature trick**: "Even Bangla-English, mid-sentence." — the poster's
+  middle transcript line switches languages the way Doppio's users actually talk.
+
 ## POST.json
 
 `POST.json` holds the post's address:
